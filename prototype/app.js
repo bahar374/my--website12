@@ -31,6 +31,8 @@ function renderCart() {
 
   badge.textContent = fa(count);
   dialBadge.textContent = fa(count);
+  const hdrTotal = $('#hdrTotal');
+  if (hdrTotal) hdrTotal.textContent = fa(total);
   cartCount.textContent = fa(count);
   cartTotal.innerHTML = `${fa(total)} <small>تومان</small>`;
 
@@ -244,6 +246,36 @@ if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
     requestAnimationFrame(loop);
   })();
 }
+
+/* ─────────  SITE HEADER (مطابق سایت اصلی)  ───────── */
+const megaBtn = $('#megaBtn');
+const megaMenu = $('#megaMenu');
+if (megaBtn && megaMenu) {
+  megaBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    megaBtn.setAttribute('aria-expanded', String(megaMenu.classList.toggle('is-open')));
+  });
+  document.addEventListener('click', e => {
+    if (!megaMenu.contains(e.target)) {
+      megaMenu.classList.remove('is-open');
+      megaBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+  megaMenu.addEventListener('click', e => {
+    if (e.target.closest('.cbmega__item')) {
+      megaMenu.classList.remove('is-open');
+      megaBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
+
+const hdrSearch = $('#hdrSearch');
+if (hdrSearch) hdrSearch.addEventListener('submit', e => {
+  e.preventDefault();
+  const q = hdrSearch.querySelector('input').value.trim();
+  if (q) searchInput.value = q;
+  openSearch();
+});
 
 renderCart();
 document.body.dataset.view = 'home';

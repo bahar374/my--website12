@@ -1,0 +1,155 @@
+/* ─────────  SITE CHROME — هدر و فوتر مطابق سایت اصلی  ───────── */
+:root{
+  --cb-cream:#F2E8D9;
+  --cb-orange:#C5650E;
+  --cb-brown:#A64F00;
+  --cb-sand:#F3D6B2;
+  --cb-sand-deep:#ECC28D;
+  --cb-line:rgba(197,101,14,.22);
+  --cb-red:#D6153B;
+}
+
+/* ═════════  HEADER  ═════════ */
+.cbh{
+  position:sticky;top:0;z-index:60;
+  background:var(--cb-cream);
+  box-shadow:0 0 10px rgba(197,101,14,.45);
+}
+.cbh__in{display:flex;align-items:center;gap:.5rem;min-height:66px}
+.cbh__brand{display:flex;align-items:center;gap:.5rem;flex:none;margin-inline-end:auto}
+.cbh__brand img{width:38px;height:38px;object-fit:contain}
+.cbh__brand span{
+  font-size:1.1rem;font-weight:900;letter-spacing:.02em;color:var(--cb-brown);
+  white-space:nowrap;
+}
+
+/* search */
+.cbsearch{
+  display:none;flex:1;max-width:560px;height:44px;
+  background:#fff;border:1px solid #E6D5BD;border-radius:12px;overflow:hidden;
+}
+.cbsearch input{
+  flex:1;min-width:0;border:0;background:none;font:inherit;font-size:.94rem;
+  padding:0 .9rem;color:var(--obsidian);
+}
+.cbsearch input:focus{outline:none}
+.cbsearch__btn{
+  width:52px;display:grid;place-items:center;flex:none;
+  background:var(--cb-orange);color:#fff;
+}
+.cbsearch__btn svg{width:20px;height:20px}
+
+/* actions */
+.cbh__actions{display:flex;align-items:center;gap:.25rem;margin-inline-start:auto}
+.cbh__icon{
+  width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+  color:var(--obsidian);
+}
+.cbh__icon svg{width:23px;height:23px}
+.cbh__icon:hover{background:rgba(197,101,14,.12);color:var(--cb-orange)}
+.cbh__cart{
+  display:flex;align-items:center;gap:.45rem;
+  height:44px;padding:0 .7rem;border-radius:12px;
+  border:1px solid var(--cb-orange);color:var(--obsidian);
+}
+.cbh__cart-price{display:none;font-size:.78rem;color:#5C564D;white-space:nowrap}
+.cbh__cart-price b{color:var(--obsidian);font-size:.85rem}
+.cbh__cart-ico{position:relative;display:grid;place-items:center}
+.cbh__cart-ico svg{width:23px;height:23px}
+.cbh__cart .badge{background:var(--cb-red);border:2px solid var(--cb-cream);top:-6px;inset-inline-start:-8px}
+.cbh__login{
+  display:none;align-items:center;height:42px;padding:0 1rem;border-radius:999px;
+  background:var(--cb-orange);color:#fff;font-size:.88rem;font-weight:600;white-space:nowrap;
+}
+.cbh__login:hover{background:var(--cb-brown)}
+
+/* nav row */
+.cbnav{display:none;position:relative;border-top:1px solid var(--cb-line);background:var(--cb-cream)}
+.cbnav__in{display:flex;align-items:center;gap:.1rem;min-height:50px;flex-wrap:wrap}
+.cbnav__link{
+  display:inline-flex;align-items:center;gap:.3rem;
+  padding:.4rem .7rem;border-radius:8px;
+  font-size:.92rem;font-weight:600;color:var(--obsidian);
+  transition:color .2s var(--ease),background .2s var(--ease);
+}
+.cbnav__link svg{width:15px;height:15px;color:var(--cb-orange)}
+.cbnav__link:hover{color:var(--cb-orange);background:rgba(197,101,14,.09)}
+.cbnav__link--all{color:var(--cb-brown);font-weight:800}
+
+/* mega menu */
+.cbmega{
+  display:none;position:absolute;inset-inline:0;top:100%;
+  background:#fff;border-top:1px solid var(--cb-line);
+  box-shadow:0 24px 40px -24px rgba(0,0,0,.35);
+  padding:1.2rem 0;
+}
+.cbmega.is-open{display:block}
+.cbmega__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.cbmega__item{
+  display:flex;align-items:center;gap:.6rem;
+  padding:.55rem .6rem;border-radius:12px;font-size:.9rem;font-weight:600;
+}
+.cbmega__ico{
+  width:38px;height:38px;border-radius:10px;flex:none;
+  display:grid;place-items:center;
+  background:var(--cb-cream);color:var(--cb-orange);
+}
+.cbmega__ico svg{width:21px;height:21px}
+.cbmega__item:hover{background:var(--cb-cream);color:var(--cb-brown)}
+
+/* ═════════  FOOTER  ═════════ */
+.cbf{background:var(--cb-sand);color:#111;margin-top:3.4rem}
+.cbf__feat{
+  display:grid;grid-template-columns:1fr 1fr;
+  border-bottom:1px solid rgba(0,0,0,.14);
+}
+.cbfeat{display:flex;align-items:center;gap:.6rem;padding:.9rem .2rem}
+.cbfeat svg{width:26px;height:26px;flex:none;color:var(--cb-brown)}
+.cbfeat strong{display:block;font-size:.88rem;font-weight:700;line-height:1.5}
+.cbfeat span{display:block;font-size:.75rem;color:#5E5446}
+
+.cbf__main{display:grid;gap:1.5rem;padding-block:1.6rem}
+.cbf__brand img{width:70px;height:70px;object-fit:contain;margin-bottom:.4rem}
+.cbf__brandname{display:block;font-size:1.25rem;font-weight:900;color:#111}
+.cbf__branden{display:block;font-size:.8rem;color:#6B6259;letter-spacing:.06em;margin-bottom:.4rem}
+.cbf__brand p{font-size:.86rem;color:#3E3E3E;text-align:justify;line-height:1.9}
+
+.cbf__col{display:flex;flex-direction:column;gap:.35rem}
+.cbf__col h4{font-size:.98rem;font-weight:800;color:#000;margin-bottom:.25rem}
+.cbf__col a{font-size:.88rem;color:#3E3E3E;line-height:1.9}
+.cbf__col a:hover{color:var(--cb-orange)}
+.cbf__tel{font-weight:700;color:#000}
+
+.cbf__social{display:flex;gap:.4rem;margin-top:.5rem}
+.cbf__social a{
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  background:#000;color:#fff;
+}
+.cbf__social svg{width:16px;height:16px}
+
+.cbf__trust{display:flex;gap:.5rem}
+.cbf__trust span{
+  width:64px;height:64px;border-radius:10px;background:#fff;
+  border:1px solid rgba(0,0,0,.12);
+  display:grid;place-items:center;text-align:center;
+  font-size:.7rem;font-weight:700;color:#333;line-height:1.3;
+}
+
+.cbf__base{
+  background:var(--cb-sand-deep);border-top:1px solid rgba(0,0,0,.1);
+  font-size:.8rem;color:#111;text-align:center;padding-block:.9rem;
+}
+
+@media (min-width:900px){
+  .cbh__in{min-height:84px;gap:1.4rem}
+  .cbh__brand img{width:46px;height:46px}
+  .cbh__brand span{font-size:1.32rem}
+  .cbsearch{display:flex}
+  .cbh__cart-price{display:inline}
+  .cbh__login{display:inline-flex}
+  .cbnav{display:block}
+  .cbf__feat{grid-template-columns:repeat(4,1fr)}
+  .cbfeat{padding:1.1rem 1rem;border-inline-start:1px solid rgba(0,0,0,.1)}
+  .cbf__feat .cbfeat:first-child{border-inline-start:0}
+  .cbf__main{grid-template-columns:1.5fr .9fr .9fr 1fr .9fr;gap:2rem;padding-block:2rem}
+}
