@@ -1,0 +1,21 @@
+services:
+  web:
+    image: nginx:1.27-alpine
+    labels:
+      base44.project: "Cheshe Bazar Redesign"
+      base44.kind: web
+      base44.port: "3000"
+    ports:
+      - "3000:80"
+    volumes:
+      # static prototype, served straight from the checkout: edits appear on reload
+      - ./prototype:/usr/share/nginx/html:ro
+    environment:
+      - BASE44_PREVIEW_MODE
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    restart: on-failure

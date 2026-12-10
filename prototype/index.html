@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FAF9F6">
+<title>چش بازار — پیشنهاد ریدیزاین موبایل‌اول</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ─────────────  TOP BAR  ───────────── -->
+<div class="topbar">
+  <div class="shell topbar__in">
+    <span class="topbar__ship">ارسال رایگان برای سفارش‌های بالای ۲٬۰۰۰٬۰۰۰ تومان</span>
+    <a class="topbar__phone" href="tel:02193112104">۰۲۱–۹۳۱۱۲۱۰۴</a>
+  </div>
+</div>
+
+<!-- ─────────────  HEADER  ───────────── -->
+<header class="hdr" id="hdr">
+  <div class="shell hdr__in">
+    <a class="brand" href="#" data-go="home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M2.5 16S7.5 7 16 7s13.5 9 13.5 9-5 9-13.5 9S2.5 16 2.5 16Z" stroke="currentColor" stroke-width="1.7"/>
+          <circle cx="16" cy="16" r="4.4" stroke="currentColor" stroke-width="1.7"/>
+          <circle cx="16" cy="16" r="1.5" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand__name">چش بازار</span>
+    </a>
+
+    <nav class="nav" aria-label="دسته‌بندی اصلی">
+      <a href="#" class="nav__link nav__link--all">دسته‌بندی کالا</a>
+      <a href="#gallery" class="nav__link" data-cat-link="زیورآلات">زیورآلات</a>
+      <a href="#gallery" class="nav__link" data-cat-link="خانه و آشپزخانه">خانه و آشپزخانه</a>
+      <a href="#gallery" class="nav__link" data-cat-link="لوازم خانگی">لوازم خانگی</a>
+      <a href="#gallery" class="nav__link" data-cat-link="هنری و کلکسیونی">هنری و کلکسیونی</a>
+      <a href="#gallery" class="nav__link" data-cat-link="شیرآلات">شیرآلات</a>
+    </nav>
+
+    <div class="hdr__actions">
+      <button class="icon-btn" id="openSearch" aria-label="جستجو">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--hide-sm" aria-label="علاقه‌مندی‌ها">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.9a4.1 4.1 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--cart" data-cart-open aria-label="سبد خرید">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h2.2l1.6 9.2a2 2 0 0 0 2 1.6h6.6a2 2 0 0 0 2-1.6L20 9H7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.4" fill="currentColor"/><circle cx="17" cy="20" r="1.4" fill="currentColor"/></svg>
+        <span class="badge" id="cartBadge">۰</span>
+      </button>
+      <button class="btn btn--ghost btn--sm hdr__login">ورود | ثبت‌نام</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ═════════════  HOME  ═════════════ -->
+<section class="view is-active" id="view-home">
+
+  <!-- HERO -->
+  <div class="shell">
+    <div class="hero">
+      <div class="hero__media">
+        <span class="hero__word" aria-hidden="true">چش بازار</span>
+        <img class="hero__img" src="assets/hero.jpg" alt="کالکشن پاییزه چش بازار روی سنگ تراورتن با نور طبیعی صبح" width="1600" height="900" fetchpriority="high">
+        <span class="hero__tag">کالکشن پاییزه</span>
+      </div>
+      <div class="hero__copy">
+        <p class="eyebrow">چش بازار · گالری چیزهای خوب</p>
+        <h1 class="hero__title">هر چیز،<br><em>یک قاب تازه</em></h1>
+        <p class="hero__lead">از دستبندهای دست‌ساز تا شیرآلات مینیمال؛ کالاهایی که با چشم انتخاب می‌شوند، نه با اسکرول.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#gallery">دیدن کالکشن
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 5.5-5.5M5 12l5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="coupon" data-copy="welcome">
+            <span class="coupon__label">کد تخفیف</span>
+            <span class="coupon__code" dir="ltr">welcome</span>
+            <span class="coupon__hint">کپی</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CATEGORY RAIL -->
+  <div class="shell">
+    <div class="rail" id="catRail" role="tablist" aria-label="دسته‌بندی‌ها">
+      <button class="rail__item is-active" data-cat="همه" role="tab">همه</button>
+      <button class="rail__item" data-cat="زیورآلات" role="tab">زیورآلات</button>
+      <button class="rail__item" data-cat="خانه و آشپزخانه" role="tab">خانه و آشپزخانه</button>
+      <button class="rail__item" data-cat="لوازم خانگی" role="tab">لوازم خانگی</button>
+      <button class="rail__item" data-cat="هنری و کلکسیونی" role="tab">هنری و کلکسیونی</button>
+      <button class="rail__item" data-cat="شیرآلات" role="tab">شیرآلات</button>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <section class="shell gallery-wrap" id="gallery">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">انتخاب این هفته</p>
+        <h2 class="section-head__title">گالری درخشان</h2>
+      </div>
+      <p class="section-head__note">چیدمان نامتقارن، تصویر بزرگ‌تر برای کالایی که بیشتر دیده می‌شود.</p>
+    </div>
+
+    <div class="gallery" id="galleryGrid">
+      <article class="card card--feature" data-cat="زیورآلات" data-id="bracelet">
+        <button class="card__media" data-open-product aria-label="دیدن دستبند کارتیه لویی ویتون">
+          <img src="assets/bracelet.jpg" alt="دستبند طلایی با آویز چشم‌زخم روی چوب گردو" loading="lazy" width="800" height="1000">
+          <span class="card__price">۳۵۰٬۰۰۰ <small>تومان</small></span>
+          <span class="card__badge">پرفروش</span>
+        </button>
+        <div class="card__body">
+          <p class="card__cat">زیورآلات</p>
+          <h3 class="card__title">دستبند کارتیه لویی ویتون زنانه</h3>
+          <div class="card__foot">
+            <span class="card__meta">رنگ ثابت · ضد حساسیت</span>
+            <button class="card__add" data-add="bracelet" aria-label="افزودن به سبد">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="هنری و کلکسیونی" data-id="doll">
+        <button class="card__media card__media--tall" data-open-product aria-label="دیدن عروسک بافتنی فرنگیس">
+          <img src="assets/doll.jpg" alt="عروسک بافتنی توت‌فرنگی دست‌ساز روی پارچه کتان" loading="lazy" width="800" height="1000">
+          <span class="card__price">تماس بگیرید</span>
+        </button>
+        <div class="card__body">
+          <p class="card__cat">هنری و کلکسیونی</p>
+          <h3 class="card__title">عروسک بافتنی فرنگیس</h3>
+          <div class="card__foot">
+            <span class="card__meta">الیاف طبیعی · دست‌ساز</span>
+            <button class="card__add" data-add="doll" aria-label="افزودن به سبد">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="شیرآلات" data-id="faucet">
+        <button class="card__media" data-open-product aria-label="دیدن شیر روشویی زیتونی">
+          <img src="assets/faucet.jpg" alt="شیر روشویی زیتونی روی سنگ مرمر" loading="lazy" width="800" height="1000">
+          <span class="card__price">۱۰٬۰۰۰٬۰۰۰ <small>تومان</small></span>
+        </button>
+        <div class="card__body">
+          <p class="card__cat">شیرآلات</p>
+          <h3 class="card__title">شیر روشویی زیتونی مدل آواتار</h3>
+          <div class="card__foot">
+            <span class="card__meta">برنج · آبکاری PVD</span>
+            <button class="card__add" data-add="faucet" aria-label="افزودن به سبد">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="هنری و کلکسیونی" data-id="lamp">
+        <button class="card__media" data-open-product aria-label="دیدن سگ‌های پشمالوی شب‌تاب">
+          <img src="assets/lamp.jpg" alt="مجسمه رزینی سگ شب‌تاب با نور گرم" loading="lazy" width="800" height="1000">
+          <span class="card__price">تماس بگیرید</span>
+        </button>
+        <div class="card__body">
+          <p class="card__cat">هنری و کلکسیونی</p>
+          <h3 class="card__title">سگ‌های پشمالوی شب‌تاب</h3>
+          <div class="card__foot">
+            <span class="card__meta">رزین · ماندگاری نور بالا</span>
+            <button class="card__add" data-add="lamp" aria-label="افزودن به سبد">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <a class="tile" href="#gallery">
+        <span class="tile__eyebrow">هدیه</span>
+        <span class="tile__title">هدیه‌های<br>زیر ۵۰۰ هزار</span>
+        <span class="tile__count">۲۴ کالا</span>
+        <span class="tile__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5m0 0 5.5-5.5M5 12l5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="shell story">
+    <div class="story__media">
+      <img src="assets/doll.jpg" alt="بافت دست‌ساز با نخ پنبه‌ای طبیعی" loading="lazy" width="800" height="1000">
+    </div>
+    <div class="story__copy">
+      <p class="eyebrow">قصهٔ دست‌ها</p>
+      <h2 class="section-head__title">هر کالا، یک روایت کوتاه</h2>
+      <p>در چش بازار هر محصول با یک عکس و یک جمله معرفی می‌شود؛ همان‌قدر که برای انتخاب کافی است. نه دیوار متن، نه عکس کوچک.</p>
+      <ul class="story__list">
+        <li><span>۰۱</span> عکاسی با نور طبیعی و پس‌زمینهٔ واقعی</li>
+        <li><span>۰۲</span> قیمت شفاف، بدون «تماس بگیرید»های گمراه‌کننده</li>
+        <li><span>۰۳</span> ارسال ۲۴ ساعته در تهران</li>
+      </ul>
+      <a class="btn btn--dark" href="#gallery">همهٔ کالاها</a>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="shell trust">
+    <div class="trust__item">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5 19 6v6c0 4-3 7-7 8.5C8 19 5 16 5 12V6l7-2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><strong>پرداخت امن</strong><span>دیجی‌پی · اسنپ‌پی · آزکی‌وام</span></div>
+    </div>
+    <div class="trust__item">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 8h11v9H3zM14 11h4l3 3v3h-7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7" cy="18.5" r="1.6" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="18.5" r="1.6" stroke="currentColor" stroke-width="1.6"/></svg>
+      <div><strong>ارسال ۲۴ ساعته</strong><span>تهران و کرج</span></div>
+    </div>
+    <div class="trust__item">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9.5 12 4l8 5.5V20H4V9.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 20v-5.5h5V20" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      <div><strong>ضمانت اصالت</strong><span>۷ روز بازگشت</span></div>
+    </div>
+    <div class="trust__item">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      <div><strong>پشتیبانی واقعی</strong><span>هر روز ۹ تا ۲۱</span></div>
+    </div>
+  </section>
+</section>
+
+<!-- ═════════════  PRODUCT  ═════════════ -->
+<section class="view" id="view-product">
+  <div class="shell">
+    <nav class="crumbs" aria-label="مسیر">
+      <button class="crumbs__back" data-go="home">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        بازگشت به گالری
+      </button>
+      <span class="crumbs__path">زیورآلات / دستبند</span>
+    </nav>
+
+    <div class="pdp">
+      <div class="pdp__media">
+        <div class="pdp__hero">
+          <img id="pdpMain" src="assets/bracelet.jpg" alt="دستبند کارتیه لویی ویتون زنانه" width="800" height="1000">
+        </div>
+        <div class="pdp__thumbs">
+          <button class="pdp__thumb is-active"><img src="assets/bracelet.jpg" alt="نمای کامل" width="120" height="120"></button>
+          <button class="pdp__thumb"><img class="zoom-1" src="assets/bracelet.jpg" alt="نمای نزدیک" width="120" height="120"></button>
+          <button class="pdp__thumb"><img class="zoom-2" src="assets/bracelet.jpg" alt="نمای جزئیات" width="120" height="120"></button>
+        </div>
+      </div>
+
+      <div class="pdp__info">
+        <p class="eyebrow">زیورآلات · ژوپینگ</p>
+        <h1 class="pdp__title">دستبند کارتیه لویی ویتون زنانه</h1>
+        <div class="pdp__rating"><span class="stars">★★★★★</span> ۴٫۸ از ۱۲۴ نظر</div>
+        <p class="pdp__price">۳۵۰٬۰۰۰ <small>تومان</small></p>
+        <p class="pdp__desc">جنس ژوپینگ، رنگ ثابت، ضد زنگ و ضد حساسیت. با بسته‌بندی هدیه ارسال می‌شود.</p>
+
+        <div class="opt">
+          <span class="opt__label">رنگ</span>
+          <div class="opt__row">
+            <button class="swatch is-active" style="--c:#C9A227" aria-label="طلایی"></button>
+            <button class="swatch" style="--c:#C9C9C4" aria-label="نقره‌ای"></button>
+            <button class="swatch" style="--c:#D8A08C" aria-label="رزگلد"></button>
+          </div>
+        </div>
+
+        <div class="opt">
+          <span class="opt__label">سایز</span>
+          <div class="opt__row">
+            <button class="size is-active">۱۶</button>
+            <button class="size">۱۷</button>
+            <button class="size">۱۸</button>
+          </div>
+        </div>
+
+        <div class="pdp__actions">
+          <div class="stepper" role="group" aria-label="تعداد">
+            <button data-qty="-1" aria-label="کاهش">−</button>
+            <span id="pdpQty">۱</span>
+            <button data-qty="1" aria-label="افزایش">+</button>
+          </div>
+          <button class="btn btn--primary btn--wide" data-add="bracelet">افزودن به سبد خرید</button>
+        </div>
+
+        <div class="acc">
+          <details open><summary>ارسال و بازگشت</summary><p>ارسال ۲۴ ساعته در تهران و ۲ تا ۳ روز کاری در سایر شهرها. بازگشت تا ۷ روز.</p></details>
+          <details><summary>ضمانت اصالت</summary><p>تمامی کالاها با ضمانت اصالت و بسته‌بندی اختصاصی ارسال می‌شوند.</p></details>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- sticky action bar (mobile) -->
+  <div class="buybar">
+    <div class="buybar__price">۳۵۰٬۰۰۰ <small>تومان</small></div>
+    <button class="btn btn--primary" data-add="bracelet">افزودن به سبد</button>
+  </div>
+</section>
+</main>
+
+<!-- ─────────────  FOOTER  ───────────── -->
+<footer class="footer">
+  <div class="shell footer__in">
+    <div class="footer__brand">
+      <span class="brand__name">چش بازار</span>
+      <p>گالری آنلاین چیزهای خوب؛ از زیورآلات دست‌ساز تا خانه و آشپزخانه.</p>
+      <div class="footer__pay">
+        <span>دیجی‌پی</span><span>اسنپ‌پی</span><span>آزکی‌وام</span><span>ترب</span>
+      </div>
+    </div>
+    <nav class="footer__col"><h4>خرید</h4><a href="#gallery">زیورآلات</a><a href="#gallery">خانه و آشپزخانه</a><a href="#gallery">شیرآلات</a><a href="#gallery">هنری و کلکسیونی</a></nav>
+    <nav class="footer__col"><h4>پشتیبانی</h4><a href="#">پیگیری سفارش</a><a href="#">شرایط بازگشت</a><a href="#">تماس با ما</a><a href="#">سوالات متداول</a></nav>
+    <nav class="footer__col"><h4>چش بازار</h4><a href="#">درباره ما</a><a href="#">وبلاگ</a><a href="#">همکاری با ما</a></nav>
+  </div>
+  <div class="shell footer__base">© ۱۴۰۴ چش بازار — پیشنهاد ریدیزاین، نسخهٔ نمایشی</div>
+</footer>
+
+<!-- ─────────────  MOBILE COMMAND DIAL  ───────────── -->
+<nav class="dial" aria-label="ناوبری موبایل">
+  <button class="dial__item is-active" data-go="home">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5v-5.5H9V20H4v-9.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+    <span>خانه</span>
+  </button>
+  <button class="dial__item" data-scroll="gallery">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+    <span>دسته‌ها</span>
+  </button>
+  <button class="dial__fab" data-cart-open aria-label="سبد خرید">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h2.2l1.6 9.2a2 2 0 0 0 2 1.6h6.6a2 2 0 0 0 2-1.6L20 9H7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.4" fill="currentColor"/><circle cx="17" cy="20" r="1.4" fill="currentColor"/></svg>
+    <span class="dial__fab-badge" id="dialBadge">۰</span>
+  </button>
+  <button class="dial__item" id="dialSearch">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    <span>جستجو</span>
+  </button>
+  <button class="dial__item" data-go="product">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 20c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    <span>حساب</span>
+  </button>
+</nav>
+
+<!-- ─────────────  CART DRAWER  ───────────── -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="سبد خرید">
+  <header class="drawer__head">
+    <h2>سبد خرید <span id="cartCount">۰</span></h2>
+    <button class="icon-btn" data-cart-close aria-label="بستن">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+  <div class="drawer__ship" id="shipBar">
+    <p id="shipText">تا ارسال رایگان ۲٬۰۰۰٬۰۰۰ تومان باقی مانده</p>
+    <div class="bar"><span id="shipFill" style="width:0%"></span></div>
+  </div>
+  <div class="drawer__items" id="cartItems"></div>
+  <footer class="drawer__foot">
+    <div class="drawer__total"><span>جمع سبد</span><strong id="cartTotal">۰ <small>تومان</small></strong></div>
+    <button class="btn btn--primary btn--wide">تکمیل خرید</button>
+    <p class="drawer__note">پرداخت امن با دیجی‌پی · اسنپ‌پی · آزکی‌وام</p>
+  </footer>
+</aside>
+
+<!-- ─────────────  SEARCH  ───────────── -->
+<div class="search" id="search" aria-hidden="true">
+  <div class="search__panel">
+    <div class="search__bar">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <input id="searchInput" type="search" placeholder="دنبال چه چیزی هستید؟" aria-label="جستجوی کالا">
+      <button class="icon-btn" data-search-close aria-label="بستن جستجو">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <p class="search__hint">پیشنهادها</p>
+    <div class="search__chips">
+      <button class="chip">دستبند</button>
+      <button class="chip">عروسک دست‌ساز</button>
+      <button class="chip">شیر روشویی</button>
+      <button class="chip">چراغ شب‌تاب</button>
+      <button class="chip">هدیه زیر ۵۰۰ هزار</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
